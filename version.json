@@ -1,8 +1,8 @@
 {
   "installer": {
-    "sha256": "5aea50e051a13fb66e4122a299709770f229f4245f3173f81b816549f719e14d",
-    "size": 57445888
+    "size": 57448448,
+    "sha256": "e8bea7218b2fd9b4044147712c7684cdc29365c72eb7ea6074459c99a7f90004"
   },
   "releaseUrl": "https://github.com/atendimentopsenedois/AjudaSuporte-Versoes/releases",
-  "version": "1.74.0"
+  "version": "1.75.0"
 }
