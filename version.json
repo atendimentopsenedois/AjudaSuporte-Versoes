@@ -1,8 +1,8 @@
 {
-  "releaseUrl": "https://github.com/atendimentopsenedois/AjudaSuporte-Versoes/releases",
-  "version": "1.78.0",
   "installer": {
-    "sha256": "18133268d2954742c1216f0f2f8d0fca5c9da865121bd80f80c98a01059ba8ae",
-    "size": 57464320
-  }
+    "sha256": "29c66d867181fa27aa6584457317d79c706f1bc97148da954e676254139b41a3",
+    "size": 57481728
+  },
+  "version": "1.79.0",
+  "releaseUrl": "https://github.com/atendimentopsenedois/AjudaSuporte-Versoes/releases"
 }
